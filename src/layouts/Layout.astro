@@ -73,6 +73,7 @@ const personJsonLd = isHome
         'https://inori.japoneson.com/',
         'https://cat.japoneson.com/',
         'https://rock.japoneson.com/',
+        'https://cupiedanny.com/',
       ],
     }
   : null;
@@ -86,6 +87,8 @@ const webPageJsonLd = {
   description,
   url: canonicalURL.href,
   inLanguage: lang,
+  // 書き手は Seina。cabin1701.com と同じ @id を指して、同じ人だとつなぐ
+  author: { '@type': 'Person', '@id': 'https://cabin1701.com/#person', name: 'Shoko "Seina" Shiraishi' },
   isPartOf: { '@type': 'WebSite', name: 'Cupie Danny', url: 'https://cupiedanny.com/' },
 };
 const pageJsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [webPageJsonLd];

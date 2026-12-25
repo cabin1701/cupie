@@ -12,54 +12,55 @@ interface Person {
   name: string;
   sub?: string;
   image: string;
+  alt: string;
   qpd?: string;
 }
 
 const people: Person[] = [
-  { name: 'Lena Burke',                         image: IMG('2018/04/QPD071.jpg'),               qpd: 'QPD071' },
-  { name: 'Waldo Mendoza',                      image: IMG('2018/04/QPD174.jpg'),               qpd: 'QPD174' },
-  { name: 'Johnny Lozada',     sub: 'ex-Menudo', image: IMG('2018/04/QPD081.jpg'),              qpd: 'QPD081' },
-  { name: 'Adel Gonzales',                      image: IMG('2018/04/QPD182.jpg'),               qpd: 'QPD182' },
-  { name: 'Issac Delgado',                      image: IMG('2018/04/QPD183.jpg'),               qpd: 'QPD183' },
-  { name: 'Alexandrer Abreu',  sub: "Havana D'Primera", image: IMG('2018/04/QPD160.jpg'),       qpd: 'QPD160' },
-  { name: 'Maykel Blanco Y Su Salsa Mayor',     image: IMG('2018/04/QPD184.jpg'),               qpd: 'QPD184' },
-  { name: 'Jose Luis Cortes',  sub: 'NG La Banda', image: IMG('2018/04/QPD161.jpg'),            qpd: 'QPD161' },
-  { name: 'Eliel Lazo',                         image: IMG('2018/04/QPD062-768x768.jpg'),       qpd: 'QPD062' },
-  { name: 'Miguelo Valdes',                     image: IMG('2018/04/QPD063-768x768.jpg'),       qpd: 'QPD063' },
-  { name: 'Martin Cohen',                       image: IMG('2018/04/QPD064-768x768.jpg'),       qpd: 'QPD064' },
-  { name: 'Rubby Guzman',                       image: IMG('2018/04/QPD067-768x768.jpg'),       qpd: 'QPD067' },
-  { name: 'Pablo Moya',                         image: IMG('2018/04/QPD117_Moya.jpg'),          qpd: 'QPD117' },
-  { name: 'John Benitez',                       image: IMG('2018/04/QPD115.jpg'),               qpd: 'QPD115' },
-  { name: 'Carlos Varela',                      image: IMG('2018/04/QPD168.jpg'),               qpd: 'QPD168' },
-  { name: 'Lucy Grau',                          image: IMG('2026/06/QPD071_.jpg'),              qpd: 'QPD071' },
-  { name: 'Amaury Perez',      sub: "Havana D'Primera", image: IMG('2018/04/QPD157.jpg'),       qpd: 'QPD157' },
-  { name: 'Yosvel Bernal Pina', sub: "Havana D'Primera", image: IMG('2018/04/QPD156.jpg'),      qpd: 'QPD156' },
-  { name: 'Rodney Barreto',                     image: IMG('2018/04/QPD163.jpg'),               qpd: 'QPD163' },
-  { name: 'Juan "Cotó" de la Cruz Antomarchi Padilla', image: IMG('2018/04/QPD164.jpg'),        qpd: 'QPD164' },
-  { name: 'Pupy Pedroso',                       image: IMG('2018/04/QPD166.jpg'),               qpd: 'QPD166' },
-  { name: 'Cristian Alejandro',                 image: IMG('2018/04/QPD171.jpg'),               qpd: 'QPD171' },
-  { name: 'Edesio Alejandro',                   image: IMG('2018/04/QPD172.jpg'),               qpd: 'QPD172' },
-  { name: 'Samuel Formell',                     image: IMG('2018/04/QPD176.jpg'),               qpd: 'QPD176' },
-  { name: 'Edemundo Pina',     sub: 'Los Van Van', image: IMG('2018/04/QPD175.jpg'),             qpd: 'QPD175' },
-  { name: 'Joaquín Betancourt',                 image: IMG('2018/04/QPD178.jpg'),               qpd: 'QPD178' },
-  { name: 'Giovanni Hidalgo',  sub: 'percusionista', image: IMG('2018/04/QPD114.jpg'),           qpd: 'QPD114' },
-  { name: 'Luis Alberto Gonzalez Perez',        image: IMG('2019/06/QPD027luisito-1-768x768.jpg'), qpd: 'QPD027' },
-  { name: 'Jessenia Olea',     sub: 'Cantante',  image: IMG('2019/06/QPD028jessenia-768x768.jpg'), qpd: 'QPD028' },
-  { name: 'Tony Rodriguez',    sub: "Havana D'Primera", image: IMG('2018/04/QPD159.jpg'),       qpd: 'QPD159' },
-  { name: 'Harold Diaz Escobar', sub: "Havana D'Primera", image: IMG('2018/04/QPD158.jpg'),     qpd: 'QPD158' },
-  { name: 'Gillian Cura',      sub: 'Cantante',  image: IMG('2026/06/QPD074.jpg'),               qpd: 'QPD074' },
-  { name: 'Yusnier Sanchez Bustamante', sub: 'Percusionista', image: IMG('2026/06/QPD077.jpg'), qpd: 'QPD077' },
-  { name: 'Jose Gola',                          image: IMG('2018/04/QPD111.jpg'),               qpd: 'QPD111' },
-  { name: 'Floyd Heglichs',                     image: IMG('2026/06/QPD072.jpg'),               qpd: 'QPD072' },
-  { name: 'Mala Entrana Paul',                  image: IMG('2026/06/QPD088-768x768.jpg'),       qpd: 'QPD088' },
-  { name: 'Luiggy Muscaria',                    image: IMG('2026/06/QPD132.jpg'),               qpd: 'QPD149' },
-  { name: 'Harry Adorno',                       image: IMG('2026/06/QPD136.jpg'),               qpd: 'QPD136' },
-  { name: 'Jose Luis',         sub: 'percusionista', image: IMG('2026/06/QPD170.jpg'),          qpd: 'QPD170' },
-  { name: 'Idolka de Erbiti',                   image: IMG('2026/06/QPD180.jpg'),               qpd: 'QPD180' },
-  { name: 'Dayramir Gonzalez',                  image: IMG('2026/06/QPD076.jpg'),               qpd: 'QPD076' },
-  { name: 'Jennifer Hernandez',                 image: IMG('2026/06/QPD148.jpg'),               qpd: 'QPD148' },
-  { name: 'Yaliet dichosa',                     image: IMG('2026/06/QPD025yaliet-768x768.jpg'), qpd: 'QPD025' },
-  { name: 'Imilcy',                             image: IMG('2026/06/QPD026imilcy-768x768.jpg'), qpd: 'QPD026' },
+  { name: 'Lena Burke',                         image: IMG('2018/04/QPD071.jpg'), alt: "Lena Burke sonríe con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD071' },
+  { name: 'Waldo Mendoza',                      image: IMG('2018/04/QPD174.jpg'), alt: "Waldo Mendoza sonríe con un puro en la mano con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD174' },
+  { name: 'Johnny Lozada',     sub: 'ex-Menudo', image: IMG('2018/04/QPD081.jpg'), alt: "Johnny Lozada sonríe con un llavero de Cupie Danny, mejilla con mejilla con Danny Rojo.",              qpd: 'QPD081' },
+  { name: 'Adel Gonzales',                      image: IMG('2018/04/QPD182.jpg'), alt: "Adel Gonzales, con las gafas de sol sobre la cabeza, sostiene un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD182' },
+  { name: 'Issac Delgado',                      image: IMG('2018/04/QPD183.jpg'), alt: "Issac Delgado sonríe con sombrero de paja con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD183' },
+  { name: 'Alexander Abreu',  sub: "Havana D'Primera", image: IMG('2018/04/QPD160.jpg'), alt: "Alexander Abreu, de Havana D’Primera, sostiene un llavero de Cupie Danny junto a una mujer con su tarjeta de colores.",       qpd: 'QPD160' },
+  { name: 'Maykel Blanco Y Su Salsa Mayor',     image: IMG('2018/04/QPD184.jpg'), alt: "Maykel Blanco sonríe con gorra con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD184' },
+  { name: 'Jose Luis Cortes',  sub: 'NG La Banda', image: IMG('2018/04/QPD161.jpg'), alt: "Jose Luis Cortes of NG La Banda sonríe con un llavero de Cupie Danny y su tarjeta de colores.",            qpd: 'QPD161' },
+  { name: 'Eliel Lazo',                         image: IMG('2018/04/QPD062-768x768.jpg'), alt: "Eliel Lazo, con sombrero negro, muestra un llavero de Cupie Danny junto a una mujer sonriente.",       qpd: 'QPD062' },
+  { name: 'Miguelo Valdes',                     image: IMG('2018/04/QPD063-768x768.jpg'), alt: "Miguelo Valdes, con gorra amarilla, sostiene un llavero de Cupie Danny junto a Danny Rojo y su barba arcoíris.",       qpd: 'QPD063' },
+  { name: 'Martin Cohen',                       image: IMG('2018/04/QPD064-768x768.jpg'), alt: "Martin Cohen sostiene un llavero de Cupie Danny junto a la cara.",       qpd: 'QPD064' },
+  { name: 'Rubby Guzman',                       image: IMG('2018/04/QPD067-768x768.jpg'), alt: "Rubby Guzman sonríe junto a Danny Rojo con un llavero de Cupie Danny.",       qpd: 'QPD067' },
+  { name: 'Pablo Moya',                         image: IMG('2018/04/QPD117_Moya.jpg'), alt: "Pablo Moya sonríe con boina negra y gafas de sol con un llavero de Cupie Danny y su tarjeta de colores.",          qpd: 'QPD117' },
+  { name: 'John Benitez',                       image: IMG('2018/04/QPD115.jpg'), alt: "John Benitez sostiene un llavero de Cupie Danny junto a Danny Rojo, que muestra la tarjeta, mientras Pablo Moya mira detrás.",               qpd: 'QPD115' },
+  { name: 'Carlos Varela',                      image: IMG('2018/04/QPD168.jpg'), alt: "Carlos Varela, con gafas oscuras redondas, sostiene un llavero de Cupie Danny y su tarjeta de colores ante una pared de ladrillo.",               qpd: 'QPD168' },
+  { name: 'Lucy Grau',                          image: IMG('2026/06/QPD071_.jpg'), alt: "Lucy Grau ríe mientras muestra un llavero de Cupie Danny.",              qpd: 'QPD071' },
+  { name: 'Amaury Perez',      sub: "Havana D'Primera", image: IMG('2018/04/QPD157.jpg'), alt: "Amaury Perez of Havana D’Primera sonríe con un llavero de Cupie Danny y su tarjeta de colores.",       qpd: 'QPD157' },
+  { name: 'Yosvel Bernal Pina', sub: "Havana D'Primera", image: IMG('2018/04/QPD156.jpg'), alt: "Yosvel Bernal Pina of Havana D’Primera sonríe con sombrero de paja con un llavero de Cupie Danny y su tarjeta de colores.",      qpd: 'QPD156' },
+  { name: 'Rodney Barreto',                     image: IMG('2018/04/QPD163.jpg'), alt: "Rodney Barreto sonríe con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD163' },
+  { name: 'Juan "Cotó" de la Cruz Antomarchi Padilla', image: IMG('2018/04/QPD164.jpg'), alt: "Juan “Cotó” de la Cruz Antomarchi Padilla sonríe en la calle, con sombrero blanco con un llavero de Cupie Danny y su tarjeta de colores.",        qpd: 'QPD164' },
+  { name: 'Pupy Pedroso',                       image: IMG('2018/04/QPD166.jpg'), alt: "Pupy Pedroso sonríe con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD166' },
+  { name: 'Cristian Alejandro',                 image: IMG('2018/04/QPD171.jpg'), alt: "Cristian Alejandro sonríe con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD171' },
+  { name: 'Edesio Alejandro',                   image: IMG('2018/04/QPD172.jpg'), alt: "Edesio Alejandro sonríe con gorra blanca y gafas de sol con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD172' },
+  { name: 'Samuel Formell',                     image: IMG('2018/04/QPD176.jpg'), alt: "Samuel Formell sonríe con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD176' },
+  { name: 'Edemundo Pina',     sub: 'Los Van Van', image: IMG('2018/04/QPD175.jpg'), alt: "Edemundo Pina of Los Van Van sonríe con gorra plana con un llavero de Cupie Danny y su tarjeta de colores.",             qpd: 'QPD175' },
+  { name: 'Joaquín Betancourt',                 image: IMG('2018/04/QPD178.jpg'), alt: "Joaquín Betancourt sonríe con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD178' },
+  { name: 'Giovanni Hidalgo',  sub: 'percusionista', image: IMG('2018/04/QPD114.jpg'), alt: "El percusionista Giovanni Hidalgo sonríe con un llavero de Cupie Danny y su tarjeta de colores.",           qpd: 'QPD114' },
+  { name: 'Luis Alberto Gonzalez Perez',        image: IMG('2019/06/QPD027luisito-1-768x768.jpg'), alt: "Luis Alberto Gonzalez Perez sonríe con camiseta rosa y gafas de sol con un llavero de Cupie Danny y su tarjeta de colores.", qpd: 'QPD027' },
+  { name: 'Jessenia Olea',     sub: 'Cantante',  image: IMG('2019/06/QPD028jessenia-768x768.jpg'), alt: "Jessenia Olea sonríe con un llavero de Cupie Danny y su tarjeta de colores.", qpd: 'QPD028' },
+  { name: 'Tony Rodriguez',    sub: "Havana D'Primera", image: IMG('2018/04/QPD159.jpg'), alt: "Tony Rodriguez of Havana D’Primera sonríe con gorra con un llavero de Cupie Danny y su tarjeta de colores.",       qpd: 'QPD159' },
+  { name: 'Harold Diaz Escobar', sub: "Havana D'Primera", image: IMG('2018/04/QPD158.jpg'), alt: "Harold Diaz Escobar of Havana D’Primera sonríe con un llavero de Cupie Danny y su tarjeta de colores.",     qpd: 'QPD158' },
+  { name: 'Gillian Cura',      sub: 'Cantante',  image: IMG('2026/06/QPD074.jpg'), alt: "Gillian Cura hace como que come un sándwich de pan con un Cupie Danny dentro, con su tarjeta en la mano.",               qpd: 'QPD074' },
+  { name: 'Yusnier Sanchez Bustamante', sub: 'Percusionista', image: IMG('2026/06/QPD077.jpg'), alt: "Yusnier Sanchez Bustamante ríe mientras sostiene un llavero de Cupie Danny sobre una caja de madera con su tarjeta.", qpd: 'QPD077' },
+  { name: 'Jose Gola',                          image: IMG('2018/04/QPD111.jpg'), alt: "Jose Gola, con gafas de sol, muestra un llavero de Cupie Danny en primer plano.",               qpd: 'QPD111' },
+  { name: 'Floyd Heglichs',                     image: IMG('2026/06/QPD072.jpg'), alt: "Floyd Heglichs, con gorra roja y gafas de sol, acerca un llavero de Cupie Danny a la cámara.",               qpd: 'QPD072' },
+  { name: 'Mala Entrana Paul',                  image: IMG('2026/06/QPD088-768x768.jpg'), alt: "Mala Entrana Paul y Danny Rojo gritan con la boca abierta mientras muestran un llavero de Cupie Danny.",       qpd: 'QPD088' },
+  { name: 'Luiggy Muscaria',                    image: IMG('2026/06/QPD132.jpg'), alt: "Luiggy Muscaria, con gorra hacia atrás y gafas, señala un llavero de Cupie Danny con la mano tatuada.",               qpd: 'QPD149' },
+  { name: 'Harry Adorno',                       image: IMG('2026/06/QPD136.jpg'), alt: "Harry Adorno sonríe con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD136' },
+  { name: 'Jose Luis',         sub: 'percusionista', image: IMG('2026/06/QPD170.jpg'), alt: "Jose Luis sonríe con gafas de sol con un llavero de Cupie Danny y su tarjeta de colores.",          qpd: 'QPD170' },
+  { name: 'Idolka de Erbiti',                   image: IMG('2026/06/QPD180.jpg'), alt: "Idolka de Erbiti sonríe con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD180' },
+  { name: 'Dayramir Gonzalez',                  image: IMG('2026/06/QPD076.jpg'), alt: "Dayramir Gonzalez, con un llavero de Cupie Danny junto a la oreja, sonríe con Tatiana y una tarjeta firmada.",               qpd: 'QPD076' },
+  { name: 'Jennifer Hernandez',                 image: IMG('2026/06/QPD148.jpg'), alt: "Jennifer Hernandez sonríe en una tienda de accesorios de batería con un llavero de Cupie Danny y su tarjeta de colores.",               qpd: 'QPD148' },
+  { name: 'Yaliet Dichosa',                     image: IMG('2026/06/QPD025yaliet-768x768.jpg'), alt: "Yaliet Dichosa sonríe ante un árbol de Navidad con un llavero de Cupie Danny y su tarjeta de colores.", qpd: 'QPD025' },
+  { name: 'Imilcy',                             image: IMG('2026/06/QPD026imilcy-768x768.jpg'), alt: "Imilcy sonríe con un llavero de Cupie Danny y su tarjeta de colores.", qpd: 'QPD026' },
 ];
 
 const trail = [
@@ -93,7 +94,7 @@ const trail = [
       <div class="gallery-grid">
         {people.map((p) => (
           <figure class="g-card">
-            <div class="g-image"><img src={p.image} alt={p.name} loading="lazy" /></div>
+            <div class="g-image"><img src={p.image} alt={p.alt} loading="lazy" /></div>
             <figcaption>
               <p class="g-name">{p.name}</p>
               {p.sub && <p class="g-sub">{p.sub}</p>}

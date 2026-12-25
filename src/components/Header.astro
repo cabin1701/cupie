@@ -18,9 +18,11 @@ type NavItem = {
 
 const nav: NavItem[] = [
   { label: 'Cupie Danny', labelEs: 'Cupie Danny', href: prefix },
-  { label: 'Gallery — Musicians & Celebrities', labelEs: 'Galería — Músicos y Celebridades', path: 'gallery-01/' },
-  { label: 'Gallery — Family & Friends', labelEs: 'Galería — Familia y Amigos', path: 'gallery-02/' },
-  { label: 'Gallery — Adventure', labelEs: 'Galería — Aventura', path: 'gallery-03/' },
+  { label: 'Gallery', labelEs: 'Galería', children: [
+    { label: 'Musicians & Celebrities', labelEs: 'Músicos y Celebridades', path: 'gallery-01/' },
+    { label: 'Family & Friends', labelEs: 'Familia y Amigos', path: 'gallery-02/' },
+    { label: 'Adventure', labelEs: 'Aventura', path: 'gallery-03/' },
+  ] },
   { label: 'Theater', labelEs: 'Teatro', path: 'theater/' },
 ];
 

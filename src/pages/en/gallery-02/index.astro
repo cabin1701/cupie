@@ -12,49 +12,50 @@ interface Person {
   name: string;
   place?: string;
   image: string;
+  alt: string;
   qpd?: string;
 }
 
 const family: Person[] = [
-  { name: 'Papa Danny Rojo',    place: 'New York', image: IMG('2018/04/QPD001Danny.jpg'),                qpd: 'QPD001' },
-  { name: 'Grandpa',            place: 'Cuba',     image: IMG('2018/04/QPD200-e1780188818137-768x768.jpg'), qpd: 'QPD200' },
-  { name: 'Grandma',            place: 'Cuba',     image: IMG('2019/06/QPD120.jpg'),                     qpd: 'QPD120' },
-  { name: 'Aunt',               place: 'Miami',    image: IMG('2019/06/QPDtania-1-768x768.jpg'),         qpd: 'QPD189' },
-  { name: 'Aunt',               place: 'Cuba',     image: IMG('2019/06/QPDdaiela-1-768x768.jpg'),        qpd: 'QPD121' },
-  { name: 'Cousin',             place: 'New York', image: IMG('2019/06/QPD079.jpg'),                     qpd: 'QPD079' },
-  { name: 'Cousin',             place: 'Miami',    image: IMG('2018/04/QPD191.jpg'),                     qpd: 'QPD191' },
-  { name: 'Cousin',             place: 'Miami',    image: IMG('2018/04/QPD192-768x682.jpg'),             qpd: 'QPD192' },
-  { name: 'Cousin',             place: 'Miami',    image: IMG('2018/04/QPD193-768x750.jpg'),             qpd: 'QPD193' },
-  { name: "aunt's mother",      place: 'Miami',    image: IMG('2018/04/QPD190.jpg'),                     qpd: 'QPD190' },
+  { name: 'Papa Danny Rojo',    place: 'New York', image: IMG('2018/04/QPD001Danny.jpg'), alt: "Danny Rojo smiles with his rainbow beard, dangling a Cupie Danny keychain.",                qpd: 'QPD001' },
+  { name: 'Grandpa',            place: 'Cuba',     image: IMG('2018/04/QPD200-e1780188818137-768x768.jpg'), alt: "Grandpa in Cuba, in a white cap and sunglasses, holds a Cupie Danny keychain on the street.", qpd: 'QPD200' },
+  { name: 'Grandma',            place: 'Cuba',     image: IMG('2019/06/QPD120.jpg'), alt: "Grandma in Cuba sits beside a smiling man, with a Cupie Danny keychain and its card.",                     qpd: 'QPD120' },
+  { name: 'Aunt',               place: 'Miami',    image: IMG('2019/06/QPDtania-1-768x768.jpg'), alt: "The aunt in Miami smiles, holding a photo of a man and a baby at the beach with the Cupie Danny card and keychain.",         qpd: 'QPD189' },
+  { name: 'Aunt',               place: 'Cuba',     image: IMG('2019/06/QPDdaiela-1-768x768.jpg'), alt: "The aunt in Cuba holds up a Cupie Danny keychain in front of a frame of old family photos.",        qpd: 'QPD121' },
+  { name: 'Cousin',             place: 'New York', image: IMG('2019/06/QPD079.jpg'), alt: "The cousin in New York, a young girl, smiles behind the Cupie Danny keychain and card.",                     qpd: 'QPD079' },
+  { name: 'Cousin',             place: 'Miami',    image: IMG('2018/04/QPD191.jpg'), alt: "A cousin in Miami looks surprised, holding a Cupie Danny keychain and its card.",                     qpd: 'QPD191' },
+  { name: 'Cousin',             place: 'Miami',    image: IMG('2018/04/QPD192-768x682.jpg'), alt: "A cousin in Miami grins, holding up a Cupie Danny keychain and its card.",             qpd: 'QPD192' },
+  { name: 'Cousin',             place: 'Miami',    image: IMG('2018/04/QPD193-768x750.jpg'), alt: "A cousin in Miami, in glasses, smiles with a Cupie Danny keychain and its card.",             qpd: 'QPD193' },
+  { name: "aunt's mother",      place: 'Miami',    image: IMG('2018/04/QPD190.jpg'), alt: "The aunt’s mother in Miami smiles, holding the Cupie Danny card and keychain.",                     qpd: 'QPD190' },
 ];
 
 const friends: Person[] = [
-  { name: 'Soko',                place: 'Japan',           image: IMG('2018/04/QPD002.jpg'),                qpd: 'QPD002' },
-  { name: 'Shiho',               place: 'Japan',           image: IMG('2018/04/QPD053.jpg'),                qpd: 'QPD053' },
-  { name: 'Minako',              place: 'Cuba',            image: IMG('2026/05/QPD022minako-768x768.jpg'),  qpd: 'QPD022' },
-  { name: 'Yukari',              place: 'Cuba',            image: IMG('2026/05/QPD023yukari-768x768.jpg'),  qpd: 'QPD023' },
-  { name: 'Todd Bryant Weeks',   place: 'Local 802, NYC',  image: IMG('2018/04/QPD113.jpg'),                qpd: 'QPD113' },
-  { name: 'Delta Apple',         place: 'New York',        image: IMG('2018/04/QPD089.jpg'),                qpd: 'QPD89'  },
-  { name: 'Annia',               place: 'New York',        image: IMG('2026/06/QPD112.jpg'),                qpd: 'QPD112' },
-  { name: 'Akemi',               place: 'New York',        image: IMG('2026/06/QPD117.jpg'),                qpd: 'QPD117' },
-  { name: 'Cousin',              place: 'Miami',           image: IMG('2026/05/QPD119.jpg'),                qpd: 'QPD119' },
-  { name: 'Arístides',           place: 'New York',        image: IMG('2026/06/QPD118.jpg'),                qpd: 'QPD118' },
-  { name: 'Ernesto Lago',        place: 'New York',        image: IMG('2026/06/QPD127.jpg'),                qpd: 'QPD127' },
-  { name: 'Maritza',             place: 'New York',        image: IMG('2026/06/QPD128Maritza-e1780294706454.jpg'), qpd: 'QPD128' },
-  { name: 'Rocio',               place: 'Quito, Ecuador',  image: IMG('2026/06/QPD141.jpg'),                qpd: 'QPD141' },
-  { name: 'Sandra',              place: 'Quito, Ecuador',  image: IMG('2026/06/QPD142_143.jpg'),            qpd: 'QPD142' },
-  { name: 'Yvette',              place: 'New York',        image: IMG('2026/05/QPD131_-scaled-e1780188644800-1024x1024.jpg'), qpd: 'QPD131' },
-  { name: 'Vico El Conde',       place: 'New York',        image: IMG('2026/06/QPD137.jpg'),                qpd: 'QPD137' },
-  { name: 'Nelida',              place: 'New York',        image: IMG('2026/06/QPD138.jpg'),                qpd: 'QPD138' },
-  { name: 'Takuro',              place: 'Xela, Guatemala', image: IMG('2026/06/QPD152_.jpg'),               qpd: 'QPD152' },
-  { name: 'Kyohei',              place: 'Xela, Guatemala', image: IMG('2026/06/QPD153.jpg'),                qpd: 'QPD153' },
-  { name: 'María Cano y Ingrid', place: 'Antigua, Guatemala', image: IMG('2026/06/QPD154.jpg'),             qpd: 'QPD154' },
-  { name: 'Tashiro',             place: 'Antigua, Guatemala', image: IMG('2026/06/QPD155.jpg'),             qpd: 'QPD154' },
-  { name: 'Jindra',              place: 'Havana, Cuba',    image: IMG('2026/06/QPD165.jpg'),                qpd: 'QPD165' },
-  { name: 'Marta',               place: 'Havana, Cuba',    image: IMG('2026/06/QPD173.jpg'),                qpd: 'QPD173' },
-  { name: 'Enrique Padron',      place: 'Havana, Cuba',    image: IMG('2026/06/QPD179.jpg'),                qpd: 'QPD179' },
-  { name: 'Grettel',             place: 'Havana, Cuba',    image: IMG('2018/04/QPD181.jpg'),                qpd: 'QPD181' },
-  { name: 'Jorge & Anita',       place: 'Havana, Cuba',    image: IMG('2026/06/QPD186.jpg'),                qpd: 'QPD186' },
+  { name: 'Soko',                place: 'Japan',           image: IMG('2018/04/QPD002.jpg'), alt: "Soko in Japan, in a kimono and large sunglasses, wears Cupie Danny dolls as earrings.",                qpd: 'QPD002' },
+  { name: 'Shiho',               place: 'Japan',           image: IMG('2018/04/QPD053.jpg'), alt: "Shiho in Japan, in a felt hat, holds Cupie Danny close to the camera while a girl behind her puckers her lips.",                qpd: 'QPD053' },
+  { name: 'Minako',              place: 'Cuba',            image: IMG('2026/05/QPD022minako-768x768.jpg'), alt: "Minako in Cuba smiles, holding a Cupie Danny keychain and its rainbow-colored card.",  qpd: 'QPD022' },
+  { name: 'Yukari',              place: 'Cuba',            image: IMG('2026/05/QPD023yukari-768x768.jpg'), alt: "Yukari in Cuba smiles in a bucket hat, holding a Cupie Danny keychain and its rainbow-colored card.",  qpd: 'QPD023' },
+  { name: 'Todd Bryant Weeks',   place: 'Local 802, NYC',  image: IMG('2018/04/QPD113.jpg'), alt: "Todd Bryant Weeks grins below the Local 802 sign in New York, with a Cupie Danny beside him.",                qpd: 'QPD113' },
+  { name: 'Delta Apple',         place: 'New York',        image: IMG('2018/04/QPD089.jpg'), alt: "Delta Apple in New York smiles with red lips, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD89'  },
+  { name: 'Annia',               place: 'New York',        image: IMG('2026/06/QPD112.jpg'), alt: "Annia in New York holds a Cupie Danny keychain against her cheek.",                qpd: 'QPD112' },
+  { name: 'Akemi',               place: 'New York',        image: IMG('2026/06/QPD117.jpg'), alt: "Akemi in New York smiles, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD117' },
+  { name: 'Michiko',             place: 'New York',        image: IMG('2026/05/QPD119.jpg'), alt: "Michiko in New York holds the Cupie Danny card, its keychain and a book titled Tantra-Tanka.",                qpd: 'QPD119' },
+  { name: 'Arístides',           place: 'New York',        image: IMG('2026/06/QPD118.jpg'), alt: "Arístides in New York smiles in round glasses, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD118' },
+  { name: 'Ernesto Lago',        place: 'New York',        image: IMG('2026/06/QPD127.jpg'), alt: "Ernesto Lago in New York smiles, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD127' },
+  { name: 'Maritza',             place: 'New York',        image: IMG('2026/06/QPD128Maritza-e1780294706454.jpg'), alt: "Maritza in New York smiles, holding a Cupie Danny keychain and its rainbow-colored card.", qpd: 'QPD128' },
+  { name: 'Rocio',               place: 'Quito, Ecuador',  image: IMG('2026/06/QPD141.jpg'), alt: "Rocio in Quito smiles, holding a Cupie Danny keychain with both hands.",                qpd: 'QPD141' },
+  { name: 'Sandra',              place: 'Quito, Ecuador',  image: IMG('2026/06/QPD142_143.jpg'), alt: "Sandra in Quito and a man with a mustache each hold up a Cupie Danny keychain.",            qpd: 'QPD142' },
+  { name: 'Yvette',              place: 'New York',        image: IMG('2026/05/QPD131_-scaled-e1780188644800-1024x1024.jpg'), alt: "Yvette in New York kisses a Cupie Danny keychain, its card held below.", qpd: 'QPD131' },
+  { name: 'Vico El Conde',       place: 'New York',        image: IMG('2026/06/QPD137.jpg'), alt: "Vico El Conde in New York smiles in a cap, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD137' },
+  { name: 'Nelida',              place: 'New York',        image: IMG('2026/06/QPD138.jpg'), alt: "Nelida in New York closes her eyes and kisses a Cupie Danny keychain, its card held below.",                qpd: 'QPD138' },
+  { name: 'Takuro',              place: 'Xela, Guatemala', image: IMG('2026/06/QPD152_.jpg'), alt: "Takuro in Xela, Guatemala, smiles, holding a Cupie Danny keychain and its rainbow-colored card.",               qpd: 'QPD152' },
+  { name: 'Kyohei',              place: 'Xela, Guatemala', image: IMG('2026/06/QPD153.jpg'), alt: "Kyohei in Xela, Guatemala, smiles, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD153' },
+  { name: 'María Cano y Ingrid', place: 'Antigua, Guatemala', image: IMG('2026/06/QPD154.jpg'), alt: "María Cano and Ingrid in Antigua, Guatemala, smile with a Cupie Danny keychain and its card.",             qpd: 'QPD154' },
+  { name: 'Tashiro',             place: 'Antigua, Guatemala', image: IMG('2026/06/QPD155.jpg'), alt: "Tashiro, in the middle, holds Cupie Danny and its card beside two others in Antigua, Guatemala.",             qpd: 'QPD154' },
+  { name: 'Jindra',              place: 'Havana, Cuba',    image: IMG('2026/06/QPD165.jpg'), alt: "Jindra in Havana kisses a Cupie Danny at night.",                qpd: 'QPD165' },
+  { name: 'Marta',               place: 'Havana, Cuba',    image: IMG('2026/06/QPD173.jpg'), alt: "Marta in Havana smiles, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD173' },
+  { name: 'Enrique Padron',      place: 'Havana, Cuba',    image: IMG('2026/06/QPD179.jpg'), alt: "Enrique Padron in Havana smiles at his desk, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD179' },
+  { name: 'Grettel',             place: 'Havana, Cuba',    image: IMG('2018/04/QPD181.jpg'), alt: "Grettel in Havana smiles in a kitchen, holding a Cupie Danny keychain and its rainbow-colored card.",                qpd: 'QPD181' },
+  { name: 'Jorge & Anita',       place: 'Havana, Cuba',    image: IMG('2026/06/QPD186.jpg'), alt: "Jorge and Anita in Havana smile with a Cupie Danny keychain and its card.",                qpd: 'QPD186' },
 ];
 
 const trail = [
@@ -87,7 +88,7 @@ const trail = [
       <div class="gallery-grid">
         {family.map((p) => (
           <figure class="g-card">
-            <div class="g-image"><img src={p.image} alt={p.name} loading="lazy" /></div>
+            <div class="g-image"><img src={p.image} alt={p.alt} loading="lazy" /></div>
             <figcaption>
               <p class="g-name">{p.name}</p>
               {p.place && <p class="g-place">- {p.place} -</p>}
@@ -101,7 +102,7 @@ const trail = [
       <div class="gallery-grid">
         {friends.map((p) => (
           <figure class="g-card">
-            <div class="g-image"><img src={p.image} alt={p.name} loading="lazy" /></div>
+            <div class="g-image"><img src={p.image} alt={p.alt} loading="lazy" /></div>
             <figcaption>
               <p class="g-name">{p.name}</p>
               {p.place && <p class="g-place">- {p.place} -</p>}
